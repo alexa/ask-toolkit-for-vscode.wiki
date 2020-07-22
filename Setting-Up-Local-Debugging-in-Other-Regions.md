@@ -8,7 +8,7 @@ Currently, testing your local skill project is only available to Amazon accounts
 2. Click **Sign In** in the upper-right corner.
 3. Click **Create your Amazon Developer account**.
 4. Complete the requested fields for your name, email, and password, and then click **Create your Amazon Developer account**. Follow the guided steps to create your account. When you reach the developer registration page, ensure that **Country/Region** for the new account is set to **United States**.
-<img width="901" alt="Screen Shot 2020-07-21 at 5 12 52 PM" src="https://user-images.githubusercontent.com/627279/88130226-d0f91200-cb8e-11ea-9276-c919a913c243.png">
+<img width="700" alt="Screen Shot 2020-07-21 at 5 12 52 PM" src="https://user-images.githubusercontent.com/627279/88130226-d0f91200-cb8e-11ea-9276-c919a913c243.png">
 
 ### 2) Link your new US-based account to your existing Amazon developer account
 
@@ -20,7 +20,8 @@ Currently, testing your local skill project is only available to Amazon accounts
 
 ### 3) Sign in to US-based account from Alexa Skills Toolkit
 
-1. From Alexa Skills Toolkit, sign in to your US-based account using the **Profile Manager**, which can be found as a context menu in the Skills Management pane. <img width="454" alt="Screen Shot 2020-07-21 at 6 48 05 PM" src="https://user-images.githubusercontent.com/627279/88146558-e41cd980-cbb0-11ea-934e-4748a24858bd.png">
+1. From Alexa Skills Toolkit, sign in to your US-based account using the **Profile Manager**, which can be found as a context menu in the Skills Management pane.
+    <img width="400" alt="Screen Shot 2020-07-21 at 6 48 05 PM" src="https://user-images.githubusercontent.com/627279/88146558-e41cd980-cbb0-11ea-934e-4748a24858bd.png">
 2. Enter a profile name for your US-based account and click **Create**. This will open the Amazon Developer login page.
 3. Sign in to your Amazon Developer account and approve the requested permissions.
 
