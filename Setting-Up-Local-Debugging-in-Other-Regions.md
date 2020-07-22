@@ -1,5 +1,3 @@
-# Setting Up Local Debugging in Other Regions
-
 Currently, testing your local skill project is only available to Amazon accounts in the North America region. However, developer accounts in other regions may still use this feature by completing the steps below. 
 
 > **NOTE:** This guide assumes you are using the [Alexa Skills Toolkit for VS Code](https://developer.amazon.com/en-US/docs/alexa/ask-toolkit/get-started-with-the-ask-toolkit-for-visual-studio-code.html) and have a local skill project on your local machine.
