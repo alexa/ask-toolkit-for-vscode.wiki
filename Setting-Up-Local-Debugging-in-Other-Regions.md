@@ -45,6 +45,6 @@ Currently, testing your local skill project is only available to Amazon accounts
     }
     ```
 4. Ensure the `skillId` attribute is also present in the configuration above. This is required for the local debugging process to start.
-5. From the sidebar, select "Test skill" to open the Alexa simulator in your browser. Ensure your are signed into your **US-based developer account** and then enable testing for your skill in **Development** from the dropdown.
+5. From the sidebar, select **Test skill** to open the Alexa simulator in your browser. Ensure your are signed into your **US-based developer account** and then enable testing for your skill in **Development** from the dropdown.
 
 To proceed with testing your skill, please follow the steps outlined in the [Test your local Alexa skill guide](https://developer.amazon.com/en-US/docs/alexa/ask-toolkit/vs-code-ask-skills.html#test).
