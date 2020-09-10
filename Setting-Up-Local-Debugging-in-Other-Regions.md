@@ -23,14 +23,14 @@ Currently, testing your local skill project is only available to Amazon accounts
 1. From Alexa Skills Toolkit, sign in to your US-based account using the **Profile Manager**, which can be found as a context menu in the Skills Management pane.
 
     <img width="400" alt="Screen Shot 2020-07-21 at 6 48 05 PM" src="https://user-images.githubusercontent.com/627279/88146558-e41cd980-cbb0-11ea-934e-4748a24858bd.png">
-2. Enter a **Profile name** (which will be used later) for your US-based account and click **Create**. This will open the Amazon Developer login page.
+2. Enter a **profile name** (which will be used later) for your US-based account and click **Create**. This will open the Amazon Developer login page.
 3. Sign in to your US-based Amazon Developer account and approve the requested permissions for the extension.
 
 ### 4) Configure your skill for new US-based account
 
 1. Ensure your active ASK profile in Alexa Skills Toolkit is set to your US-based account profile. This can be configured at any time in the bottom status bar of VS Code in **ASK Profile**.
 2. Open a local skill project which you plan to use for local debugging by clicking **Open local skill** under the Skills Management pane.
-3. Open the skill projects’s `ask-resources.json` file and update the profile name of your skill to the **Profile name** of your US-based Amazon profile created previously:
+3. Open the skill projects’s `ask-resources.json` file and update the profile name of your skill to the **profile name** of your US-based Amazon profile created previously:
     ```jsonc
     {
       "askToolkitResourcesVersion": "2020-04-15",
